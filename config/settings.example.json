@@ -1,4 +1,5 @@
 {
   "$schema": "https://pi.dev/schemas/settings.schema.json",
-  "externalEditor": "hx"
+  "externalEditor": "hx",
+  "defaultTools": ["+grep", "+find", "+ls"]
 }
