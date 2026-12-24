@@ -1,0 +1,26 @@
+{
+  "$schema": "https://pi.dev/schemas/mcp.schema.json",
+  "mcpServers": {
+    "fetch": {
+      "command": "uvx",
+      "args": ["mcp-server-fetch"],
+      "description": "Fetch web pages and convert HTML to clean markdown"
+    },
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"],
+      "description": "Look up up-to-date documentation and examples for libraries and frameworks"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp"],
+      "description": "Inspect, interact with, and verify live web pages in a browser"
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@latest"],
+      "enabled": false,
+      "description": "Chrome DevTools debugging, console inspection, and performance profiling (enable via /mcp)"
+    }
+  }
+}
