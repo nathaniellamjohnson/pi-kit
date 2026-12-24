@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.log
+auth.json
+free-pool.json
+sessions/
+models-store.json
